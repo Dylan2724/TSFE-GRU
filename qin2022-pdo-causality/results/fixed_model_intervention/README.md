@@ -1,0 +1,3 @@
+# Fixed-centered-model origin-safe intervention
+
+Same centered-trained networks, training scalers, seasonal template, raw history and forecast origins. Only the final 6 trend inputs (and their compensating residuals) are revised at each origin: the last available centered trend, T[t-6], is carried forward through t. This makes the input construction future-invariant and implements one endpoint strategy mentioned in the SI. The comparison avoids retraining and wholesale replacement of the historical filter, but a changed endpoint representation can introduce train/inference distribution shift. It is not a unique decomposition of the causal effect. Positive differences mean the future-informed original inputs performed better.

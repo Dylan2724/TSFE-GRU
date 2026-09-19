@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "prediction_seeds": {
+    "centered": 30,
+    "causal": 30,
+    "plain_gru": 30,
+    "expanding": 30,
+    "ewma": 30
+  },
+  "checkpoint_files": 120,
+  "maximum_summary_roundoff": 2.220446049250313e-16,
+  "figure_panels": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "figure_a_equal_weight_points": 26,
+  "citation_metadata": "draft; repository authors not supplied",
+  "verified_utc": "2026-09-19T15:52:24.864437+00:00",
+  "scope": "Repository reorganization and artifact replay; original full-training results retained.",
+  "unit_tests": {
+    "count": 16,
+    "status": "PASS",
+    "log": "verification/causality_tests.txt"
+  },
+  "checkpoint_replay": {
+    "centered": {
+      "model": "centered",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    },
+    "causal": {
+      "model": "causal",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    },
+    "plain_gru": {
+      "model": "plain_gru",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    },
+    "ewma": {
+      "model": "ewma",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    },
+    "expanding": {
+      "model": "expanding",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    },
+    "endpoint": {
+      "model": "endpoint",
+      "mode": "replay",
+      "seeds": 30,
+      "n_origins": 421,
+      "max_checkpoint_replay_error": 0.0,
+      "checkpoint_comparison": "PASS"
+    }
+  },
+  "shorter_filter_replay": {
+    "status": "PASS",
+    "families": 2,
+    "seeds_per_family": 30,
+    "models": [
+      "centered",
+      "causal"
+    ],
+    "full_batch_then_421_origin_subset": true
+  },
+  "all_experiments_replay_exit_code": 0,
+  "cpu_training_smoke": {
+    "status": "PASS",
+    "seeds": 1,
+    "epochs": 1,
+    "all_experiment_entry_points_completed": true,
+    "used_in_manuscript": false
+  },
+  "bootstrap_smoke": {
+    "status": "PASS",
+    "blocks": [
+      12,
+      24,
+      60
+    ],
+    "comparators": [
+      "causal",
+      "expanding",
+      "ewma"
+    ],
+    "time_repetitions": 20,
+    "seed_repetitions": 100,
+    "replaced_archived_intervals": false
+  },
+  "tables": {
+    "table_S1.csv": 30,
+    "table_S2.csv": 18,
+    "table_S3.csv": 18,
+    "table_S4.csv": 36,
+    "table_S5.csv": 30,
+    "table_S6.csv": 18,
+    "table_S7.csv": 18,
+    "table_S8.csv": 18,
+    "table_S9.csv": 6
+  },
+  "historical_snapshot": {
+    "files": 680,
+    "missing": 0,
+    "changed_files": [
+      ".gitignore",
+      "DATA_SOURCES.md",
+      "README.md",
+      "requirements.txt"
+    ],
+    "original_experiment_data_predictions_checkpoints_statistics_unchanged": true
+  },
+  "figure_visual_inspection": {
+    "status": "PASS",
+    "two_rows": true,
+    "no_text_overlap": true,
+    "all_panels_inspected": true
+  },
+  "batch_archives_verified": 4,
+  "git_publication": "local files only; no commit or push performed"
+}

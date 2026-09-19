@@ -1,0 +1,15 @@
+{
+  "Abstract": 139,
+  "Plain Language Summary": 119,
+  "Main Text": 1321,
+  "Open Research": 68,
+  "Figure Caption": 91,
+  "key_point_characters": [
+    139,
+    131,
+    133
+  ],
+  "approximate_PU_including_PLS_and_equation_tokens": 4.476,
+  "note": "Conservative token-based estimate, not the publisher word counter. One figure, no main-text table.",
+  "rounded_claims_checked": 18
+}

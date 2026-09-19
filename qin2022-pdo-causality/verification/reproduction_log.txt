@@ -1,0 +1,21 @@
+Repository update verification
+
+1. Initial tools/verify_snapshot.py: PASS, 680 historical release files.
+2. tools/build_release.py: exported and compared 150 model-specific prediction files and 120 checkpoint files; generated nine SI tables and public result views.
+3. tools/build_figure.py: regenerated current two-row Figure 1 with matched and published GRU references; inspected all panels.
+4. python -m unittest discover -s tests -v: PASS, 16 tests. Full output: causality_tests.txt.
+5. experiments/run_all.py --mode replay --seeds 30 --output reproduction_runs/release_replay: PASS, exit 0. Full output: replay_full_log.txt.
+   Centered, causal, plain GRU, EWMA, expanding and endpoint: all 30 seeds, maximum difference from stored predictions 0.0.
+   Two shorter-filter interpretations: 30 seeds each; full original inference batch replayed before selecting 421 common origins.
+   Persistence/AR/component-wise AR refitted and checked against stored predictions.
+6. experiments/run_all.py --mode train --seeds 1 --epochs 1 --output reproduction_runs/cpu_smoke: PASS, all entry points complete. These smoke results are not manuscript results.
+7. experiments/recompute_inference.py --repetitions 20 --seed-repetitions 100 --output reproduction_runs/statistics_smoke: PASS for causal/expanding/EWMA and blocks 12/24/60. Archived 2,000/10,000-resample results were not changed.
+8. tools/verify_release.py: PASS; recomputed mean/SD differ from stored values by at most 2.23e-16. Raw observations, prediction arrays and checkpoint tensors agree with sources.
+9. tools/restore_batch_orders.py --verify-only: PASS, four compressed archives. Restored NPY arrays and temporary reruns are ignored by Git and the release manifest.
+10. Historical comparison: all 680 prior files remain; only README, DATA_SOURCES, requirements comments and .gitignore changed. Original experiment outputs remain byte-for-byte unchanged.
+
+Debugging note: an initial shorter-filter replay selected 421 rows before model inference, changing its batch shape and producing differences up to 2.5e-4. The final implementation replays the original 431-row batch and then selects common dates. Final checks passed without relaxing numerical tolerances.
+
+Environment: Python 3.12.7; PyTorch 2.12.1+cpu. This validates saved weights and new entry points, not exact CPU recreation of the legacy CUDA training trajectory.
+CITATION.cff remains an explicitly marked metadata draft because repository authors were not supplied.
+Original DOCX manuscripts were copied without editing. No Git commit or remote push was performed.

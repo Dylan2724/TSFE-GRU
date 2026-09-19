@@ -1,0 +1,22 @@
+{
+  "word_counts_display_equations_excluded": {
+    "Abstract": 142,
+    "Plain Language Summary": 116,
+    "Main Text": 1546,
+    "Open Research": 63,
+    "Figure Caption": 95,
+    "approx_AGU_PU": 4.57,
+    "PU_note": "AGU fees guidance excludes PLS, Open Research, Key Points and references; each display equation counts as one word. Approximation, not the submission system count."
+  },
+  "EWMA_seeds": 30,
+  "origins": 421,
+  "paired_initialization_batch_order_targets": "PASS",
+  "all_180_EWMA_scores_recomputed": "PASS",
+  "maximum_float32_score_roundoff": 2.651286172827838e-07,
+  "EWMA_delta_R_CI_positive_all_12_24_60_month_blocks": true,
+  "hashes": {
+    "comment_v1.md": "7415dbfbf31f63428c2eb23f6201e4777fd4fdebd6aea3b39bfeec421edcda6a",
+    "figure1_v1.png": "ea515eedc870c89c6b2ae52df62edd3b3f7c667c1e9da373b339fbc56e65108a",
+    "figure1_v1.pdf": "151bc2fd90259cabb8fa1da9fbb44ac164af869b0da9c407ae3b0c48321cf083"
+  }
+}

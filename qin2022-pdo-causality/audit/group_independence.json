@@ -1,0 +1,12 @@
+{
+  "check": "Changing S/R training data leaves T and plain GRU weights unchanged",
+  "maximum_parameter_differences": {
+    "gru.weight_ih_l0": 0.0,
+    "gru.weight_hh_l0": 0.0,
+    "gru.bias_ih_l0": 0.0,
+    "gru.bias_hh_l0": 0.0,
+    "output.weight": 0.0,
+    "output.bias": 0.0
+  },
+  "n_independent_models_checked": 90
+}

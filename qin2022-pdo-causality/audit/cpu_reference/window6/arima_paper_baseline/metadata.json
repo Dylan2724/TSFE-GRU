@@ -1,0 +1,11 @@
+{
+  "order": [
+    6,
+    0,
+    5
+  ],
+  "trend": "constant",
+  "fit_period": "1854-1978",
+  "state_updates": "observations through origin only; no parameter refits",
+  "warnings": []
+}

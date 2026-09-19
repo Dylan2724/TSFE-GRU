@@ -1,0 +1,14 @@
+{
+  "torch": "1.10.0+cu113",
+  "python": "3.7.1 (default, Oct 28 2018, 08:39:03) [MSC v.1912 64 bit (AMD64)]",
+  "cuda": "11.3",
+  "cudnn": 8200,
+  "device": "NVIDIA RTX A5500 Laptop GPU",
+  "groups": 210,
+  "seconds": 246.98902344703674,
+  "tf32": false,
+  "deterministic": true,
+  "epochs": 100,
+  "optimizer": "RMSprop lr=.001 momentum=.9; sum of independent mean L1 losses",
+  "architecture": "Block-diagonal packing of independent 1-layer 10-unit GRUs; masked cross-group gradients"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.pdo.dat",
+  "retrieved_utc": "2026-09-18T13:17:37.051711+00:00",
+  "sha256": "b3740cd1848208a8937521794688919551df2cd4986a9cfb30fe75c2450e50be",
+  "raw_sha256": "f271559b8d1bac075c80a06c557fbab9d6d47b1894b283c16525571107b19870",
+  "period": [
+    "1854-01",
+    "2020-12"
+  ],
+  "n_months": 2004,
+  "warning": "Current NOAA snapshot, not a verified 2020 publication vintage.",
+  "local_comparison": {
+    "path": "not distributed: local historical PDO comparison file",
+    "sha256": "c6af875c4825d48b68bd81a2ac3f40401f926a4a5ff0aafe9b485a86d08c2029",
+    "n_different": 28,
+    "max_abs_difference": 0.020000000000000018
+  }
+}

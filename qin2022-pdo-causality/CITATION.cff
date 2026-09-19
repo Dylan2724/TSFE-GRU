@@ -1,0 +1,41 @@
+# Draft metadata. The repository authors and public repository URL were not supplied.
+# Add authors before treating this file as a complete CFF citation record.
+cff-version: 1.2.0
+message: >-
+  Citation metadata draft for the independent reproducibility study.
+  Project author information must be completed before release citation.
+title: Qin 2022 GRL Comment Reproducibility
+type: software
+abstract: >-
+  Independent reconstruction of monthly PDO forecasting and comparison of
+  centered decomposition with causal trailing and expanding preprocessing.
+  Includes 30-seed predictions, checkpoints, uncertainty analyses and figures.
+keywords:
+  - Pacific Decadal Oscillation
+  - time-series forecasting
+  - reproducibility
+  - look-ahead preprocessing
+references:
+  - type: article
+    title: Deep Learning for Multi-Timescales Pacific Decadal Oscillation Forecasting
+    authors:
+      - family-names: Qin
+        given-names: M.
+      - family-names: Du
+        given-names: Z.
+      - family-names: Hu
+        given-names: L.
+      - family-names: Cao
+        given-names: W.
+      - family-names: Fu
+        given-names: Z.
+      - family-names: Qin
+        given-names: L.
+      - family-names: Wu
+        given-names: S.
+      - family-names: Zhang
+        given-names: F.
+    year: 2022
+    journal: Geophysical Research Letters
+    volume: 49
+    doi: 10.1029/2021GL096479

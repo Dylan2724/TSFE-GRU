@@ -1,0 +1,10 @@
+{
+  "renderer_attempt": "render_docx.py: failed because soffice.exe not installed",
+  "fallback": "Microsoft Word COM ExportAsFixedFormat, hidden independent instance; bundled pypdfium2 page rasterization",
+  "pages": 6,
+  "all_pages_visually_inspected": true,
+  "native_display_equations": 4,
+  "raw_latex_in_docx": false,
+  "visual_revision": "Removed inherited title border and theme fonts; fixed display equation spacing, native display mode, caption weight and front-matter page break",
+  "docx_sha256": "e4e30e6f42514cb7e251e120a8183bbe11d7b2949a173ed1ade943e322c30d3b"
+}

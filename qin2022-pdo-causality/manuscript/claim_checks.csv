@@ -1,0 +1,19 @@
+claim,value,rounded_in_text,source
+SGRU-centered R lead 1,0.9116392464461156,0.912,results/summary.csv
+SGRU-causal R lead 1,0.8568132414680966,0.857,results/summary.csv
+R delta_mean lead 1,0.0548260049780187,0.055,results/table_B.csv
+R time_ci_low lead 1,0.0426505437521384,0.043,results/table_B.csv
+R time_ci_high lead 1,0.0766958967115266,0.077,results/table_B.csv
+SGRU-centered R lead 3,0.895243441106227,0.895,results/summary.csv
+SGRU-causal R lead 3,0.5657369224343035,0.566,results/summary.csv
+R delta_mean lead 3,0.3295065186719234,0.330,results/table_B.csv
+R time_ci_low lead 3,0.24578372567079,0.246,results/table_B.csv
+R time_ci_high lead 3,0.4584405823443437,0.458,results/table_B.csv
+SGRU-centered R lead 6,0.8481542677624694,0.848,results/summary.csv
+SGRU-causal R lead 6,0.3103464241778839,0.310,results/summary.csv
+R delta_mean lead 6,0.5378078435845856,0.538,results/table_B.csv
+R time_ci_low lead 6,0.3846751684718293,0.385,results/table_B.csv
+R time_ci_high lead 6,0.7426197072503415,0.743,results/table_B.csv
+Fixed-model intervention R lead 6,0.3088214744217897,0.309,results/fixed_model_intervention/metrics.csv
+RMSE difference lead 6,0.4671079335273798,0.467,results/table_B.csv
+MAE difference lead 6,0.3752445816124185,0.375,results/table_B.csv

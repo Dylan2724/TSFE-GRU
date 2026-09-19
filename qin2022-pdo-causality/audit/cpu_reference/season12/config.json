@@ -1,0 +1,16 @@
+{
+  "epochs": 100,
+  "seasonal_period": 12,
+  "momentum": 0.9,
+  "end": "2020-12",
+  "lag": 60,
+  "horizon": 6,
+  "split": "1979-01",
+  "batch_size": 32,
+  "hidden": 10,
+  "lr": 0.001,
+  "scaler": "training-only minmax [-1,1]",
+  "rolling": "expanding preprocessing; frozen causal network weights",
+  "data_sha256": "b3740cd1848208a8937521794688919551df2cd4986a9cfb30fe75c2450e50be",
+  "training_code_sha256": "20f922a2c1cb90e84e8f31654395791c9cd1fd19d308e14d8f21b53ae366f880"
+}

@@ -1,0 +1,3 @@
+# Causal forecasts initialized from pre-1979 history
+
+The first origin is December 1978. Predictions always recurse six steps, including when not all six targets are observed. Metrics use a lead-specific finite-target mask: 504 lead-1 pairs, decreasing to 499 lead-6 pairs; each lead ends December 2020. The networks and static normalizers were fit before 1979. Causal seasonal templates use pre-1979 data; rolling templates and normalizers use only each origin prefix. No test-period gradient updates occur. These scores use different dates from the primary split-local comparison and must not be directly subtracted from centered scores.

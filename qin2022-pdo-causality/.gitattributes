@@ -1,0 +1,15 @@
+# Preserve byte-for-byte checksums on Windows, Linux and macOS.
+# Scientific archives and the manifest include historical CRLF as well as LF files.
+* -text
+*.py diff
+*.md diff
+*.csv diff
+*.json diff
+*.yml diff
+*.cff diff
+*.png binary
+*.pdf binary
+*.docx binary
+*.pt binary
+*.npz binary
+*.npy binary

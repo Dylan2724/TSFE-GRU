@@ -1,0 +1,9 @@
+{
+  "families": [
+    "SI m=13, S=12",
+    "m=6, S=6",
+    "m=6, S=12"
+  ],
+  "n_common_origins": 421,
+  "warning": "Common-date scores isolate evaluation-date changes; training samples still follow each filter support."
+}
